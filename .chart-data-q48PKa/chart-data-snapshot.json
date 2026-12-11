@@ -1,0 +1,43 @@
+{
+  "conversion": "chart_data_snapshot",
+  "converted_chart_count": 2,
+  "converted_charts": [
+    {
+      "chart_part": "ppt/slides/charts/chart1.xml",
+      "owner_slide": 9,
+      "point_count": 9,
+      "series_count": 1,
+      "source_note": "ChallengeMap measured results, docs/RESULTS.md, Duplicate detection, 11 November 2026. F1 at similarity cutoffs 0.60 through 1.00.",
+      "workbook_part": "ppt/embeddings/chart-data-snapshot-001.xlsx"
+    },
+    {
+      "chart_part": "ppt/slides/charts/chart2.xml",
+      "owner_slide": 10,
+      "point_count": 2,
+      "series_count": 1,
+      "source_note": "ChallengeMap measured results, docs/RESULTS.md, Clustering agreement with ground truth, 11 November 2026. Character TF-IDF agglomerative clustering on the 3,000-report mixed sample and its 1,033-report English subset.",
+      "workbook_part": "ppt/embeddings/chart-data-snapshot-002.xlsx"
+    }
+  ],
+  "detected_chart_owner_slides": [
+    9,
+    10
+  ],
+  "experimental": true,
+  "input_sha256": "fc4c5138f831e0089d3275d0ea465579b4563d5f72d9dac5ebe1c2f17f900bad",
+  "new_formulas_describe_snapshot_only": true,
+  "output_bytes": 3661663,
+  "output_sha256": "4e9d55e07dca92d29a485ff06cafeb3a7c760019464f3006d4a89af2d7030db6",
+  "portable_chart_validation_passed": true,
+  "portable_validated_owner_slides": [
+    9,
+    10
+  ],
+  "preserved_existing_workbook_chart_count": 0,
+  "preserved_existing_workbook_charts": [],
+  "schema_version": "experimental.literal-chart-workbook-snapshot.v1",
+  "source_formula_required_slides": [],
+  "source_formulas_preserved": false,
+  "source_workbook_preserved": false,
+  "source_workbook_required_slides": []
+}

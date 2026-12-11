@@ -197,6 +197,7 @@ Python 3.12 (`.github/workflows/ci.yml`) plus `npm run build` for the frontend.
 | [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Runtime architecture, request flows, data model, deviations from the target stack |
 | [`docs/RESULTS.md`](docs/RESULTS.md) | Measured ARI/NMI/purity, dedup sweep, routing baseline, error analysis, what was not measured |
 | [`docs/VIVA.md`](docs/VIVA.md) | Demo script, anticipated questions and honest answers |
+| [`docs/PRESENTATION_PLAN.md`](docs/PRESENTATION_PLAN.md) | Three-presenter run of show: slide split, timings, handoffs and question ownership |
 | [`docs/MASTER_PLAN.md`](docs/MASTER_PLAN.md) | Plan of record: audit, target design, phase order and gates |
 
 ## Project layout
